@@ -1,0 +1,10 @@
+[
+  { "id": "rangos", "name": "RANGOS GLOBALES", "icon": "👑", "hasSub": true },
+  { "id": "survival", "name": "SURVIVAL ASTRAL", "icon": "🌌", "hasSub": false },
+  { "id": "skyblock", "name": "SKYBLOCK NEBULA", "icon": "🪐", "hasSub": true },
+  { "id": "boxpvp", "name": "BOXPVP ECLIPSE", "icon": "⚔️", "hasSub": true },
+  { "id": "gens", "name": "GENS ESTELAR", "icon": "⚡", "hasSub": true },
+  { "id": "llaves", "name": "LLAVES Y CRATES", "icon": "🗝️", "hasSub": false },
+  { "id": "coins", "name": "ASTRAL COINS", "icon": "💎", "hasSub": false },
+  { "id": "unbans", "name": "DESBANEOS", "icon": "🛡️", "hasSub": false }
+]

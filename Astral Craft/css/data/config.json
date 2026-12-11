@@ -1,0 +1,19 @@
+{
+  "serverName": "ASTRALCRAFT NETWORK",
+  "brandShort": "ASTRALCRAFT",
+  "versionTag": "Java & Bedrock 1.20+",
+  "ip": "play.astralcraft.net",
+  "playersOnline": 842,
+  "discordMembers": 6190,
+  "discordUrl": "https://discord.gg/kwRtEZeQE",
+  "goalTitle": "EVENTO ASTRAL KEY-ALL (X5 LLAVES CÓSMICAS)",
+  "goalPercent": 64,
+  "topDonor": {
+    "name": "Yahir8K",
+    "amount": "$145.00 USD"
+  },
+  "coupons": {
+    "ASTRAL20": 0.20,
+    "COSMOS10": 0.10
+  }
+}

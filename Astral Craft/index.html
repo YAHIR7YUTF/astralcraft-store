@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AstralCraft Network — Tienda Oficial</title>
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/modals.css">
+    <link rel="stylesheet" href="css/animations.css">
+</head>
+<body>
+    <header class="hero-header">
+        <div class="hero-overlay"></div>
+
+        <nav class="top-bar">
+            <div class="top-left-actions">
+                <a href="#foros" class="pill-btn">← Volver a AstralCraft</a>
+                <span class="server-version-tag" id="serverVersionTag">Java & Bedrock 1.20+</span>
+                <button type="button" class="pill-btn" id="openOrdersHistoryBtn">Mis Órdenes</button>
+            </div>
+
+            <div class="top-right-actions">
+                <button type="button" class="cart-trigger-btn" id="openCartBtn">
+                    <span>🛒 Carrito</span>
+                    <span class="cart-badge" id="cartCountBadge">0</span>
+                </button>
+
+                <div class="user-box" id="openLoginModal" title="Configurar Nick de Minecraft">
+                    <div class="user-text">
+                        <span class="user-nick" id="currentNick">Invitado</span>
+                        <span class="user-sub" id="userEditionLabel">HAZ CLIC PARA VINCULAR CUENTA</span>
+                    </div>
+                    <img src="https://mc-heads.net/avatar/MHF_Question/40" alt="Avatar" class="user-avatar" id="userAvatarImg">
+                </div>
+            </div>
+        </nav>
+
+        <div class="hero-center">
+            <div class="server-stat" id="copyIpBtn" role="button" tabindex="0">
+                <span class="stat-badge cyan" id="playersCount">0</span>
+                <div class="stat-icon play">▶</div>
+                <div class="stat-info">
+                    <strong id="serverIp">play.astralcraft.net</strong>
+                    <small id="copyStatus">HAZ CLIC PARA COPIAR IP</small>
+                </div>
+            </div>
+
+            <div class="brand-logo">
+                <div class="astral-emblem pulse-glow">✦</div>
+                <h1 class="brand-title" id="brandTitle">ASTRALCRAFT</h1>
+                <p class="brand-subtitle">NETWORK STORE</p>
+            </div>
+
+            <a href="#" target="_blank" rel="noopener" class="server-stat" id="discordLink">
+                <span class="stat-badge violet" id="discordCount">0</span>
+                <div class="stat-info right">
+                    <strong>COMUNIDAD DISCORD</strong>
+                    <small>SOPORTE Y SORTEOS 24/7</small>
+                </div>
+                <div class="stat-icon discord">💬</div>
+            </a>
+        </div>
+    </header>
+
+    <main class="container main-grid">
+        <aside class="sidebar">
+            <h2 class="sidebar-title">SELECCIONA UNA MODALIDAD</h2>
+            <ul class="category-list" id="categoryList"></ul>
+
+            <div class="sidebar-widget">
+                <h3>TOP DONADOR DEL MES</h3>
+                <div class="top-donor-card">
+                    <img src="https://mc-heads.net/avatar/Steve/36" alt="Top Donador" id="topDonorAvatar">
+                    <div>
+                        <strong id="topDonorName">Cargando...</strong>
+                        <small id="topDonorAmount">$0.00 USD</small>
+                    </div>
+                </div>
+            </div>
+
+            <div class="sidebar-widget">
+                <h3>EVENTOS ACTIVOS</h3>
+                <ul class="event-mini-list" id="eventsMiniList"></ul>
+            </div>
+        </aside>
+
+        <section class="content-column">
+            <div class="panel">
+                <div class="panel-top-row">
+                    <h2 class="panel-heading" id="catalogHeading">PAQUETES DESTACADOS</h2>
+                    <button type="button" class="btn-reset-filter" id="resetFilterBtn" hidden>Ver Destacados</button>
+                </div>
+                <div class="packages-grid" id="packagesGrid"></div>
+            </div>
+
+            <div class="panel goal-panel">
+                <div class="goal-header">
+                    <div>
+                        <span class="goal-label">BIENVENIDO(A) A LA TIENDA OFICIAL</span>
+                        <h2 class="store-welcome-title" id="storeWelcomeTitle">ASTRALCRAFT NETWORK TIENDA</h2>
+                    </div>
+
+                    <div class="goal-progress-box">
+                        <div class="goal-text">
+                            <strong id="goalTitle">EVENTO ASTRAL KEY-ALL</strong>
+                            <span id="goalPercent">0%</span>
+                        </div>
+                        <div class="progress-track">
+                            <div class="progress-fill" id="goalBar" style="width: 0%;"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <p class="store-text" id="welcomeText"></p>
+
+                <div class="info-grid-two">
+                    <div class="info-block">
+                        <h3>SOPORTE DE COMPRAS</h3>
+                        <p>
+                            Los rangos y llaves se entregan automáticamente en menos de 5 minutos mediante Tebex/RCON.
+                            Si pasan 20 minutos y no recibes tu compra, abre un ticket en Discord con tu comprobante.
+                        </p>
+                        <a href="#" target="_blank" rel="noopener" class="btn-discord" id="supportDiscordBtn">
+                            Abrir Ticket en Discord
+                        </a>
+                    </div>
+
+                    <div class="info-block">
+                        <h3>MÉTODOS DE PAGO ACEPTADOS</h3>
+                        <p>
+                            Aceptamos PayPal, tarjetas de crédito/débito internacionales, OXXO, MercadoPago y Paysafecard.
+                            Todos los precios están expresados en Dólares Estadounidenses (USD).
+                        </p>
+                        <div class="payment-pills">
+                            <span>PayPal</span>
+                            <span>Visa / MC</span>
+                            <span>MercadoPago</span>
+                            <span>OXXO</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="info-block policy-box">
+                    <h3>POLÍTICA DE REEMBOLSO Y TÉRMINOS</h3>
+                    <p>
+                        Todos los pagos son digitales, finales y no reembolsables. Abrir una disputa o contracargo (chargeback)
+                        conllevará la suspensión permanente e irreversible de tu cuenta en toda la red de AstralCraft.
+                    </p>
+                    <div class="legal-buttons">
+                        <button type="button" class="btn-legal" data-legal="Términos y Condiciones">Términos y Condiciones</button>
+                        <button type="button" class="btn-legal" data-legal="Política de Privacidad">Política de Privacidad</button>
+                        <button type="button" class="btn-legal" data-legal="Aviso Legal">Aviso Legal</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <aside class="cart-drawer" id="cartDrawer" aria-hidden="true">
+        <div class="cart-drawer-header">
+            <h3>Tu Carrito Astral</h3>
+            <button type="button" class="modal-close" id="closeCartBtn">✕</button>
+        </div>
+
+        <div class="cart-user-strip">
+            Comprando para: <strong id="cartPlayerNick">Invitado</strong>
+        </div>
+
+        <div class="cart-items-list" id="cartItemsList"></div>
+
+        <div class="cart-footer">
+            <div class="coupon-row">
+                <input type="text" id="couponInput" placeholder="Cupón (ej. ASTRAL20)">
+                <button type="button" id="applyCouponBtn">Aplicar</button>
+            </div>
+            <div class="cart-totals">
+                <div><span>Subtotal:</span> <span id="cartSubtotal">$0.00 USD</span></div>
+                <div><span>Descuento:</span> <span id="cartDiscount">-$0.00 USD</span></div>
+                <div class="total-final"><span>Total a pagar:</span> <span id="cartTotal">$0.00 USD</span></div>
+            </div>
+            <button type="button" class="btn-checkout" id="checkoutBtn">Proceder al Pago</button>
+        </div>
+    </aside>
+
+    <div class="modal-backdrop" id="modalBackdrop" hidden>
+        <div class="modal-card">
+            <button type="button" class="modal-close" id="closeModal">✕</button>
+            <div id="modalBody"></div>
+        </div>
+    </div>
+
+    <div class="toast-container" id="toastContainer"></div>
+
+    <script type="module" src="js/main.js"></script>
+</body>
+</html>

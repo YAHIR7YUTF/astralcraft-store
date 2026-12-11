@@ -1,0 +1,98 @@
+[
+  {
+    "id": "nova-perma",
+    "category": "rangos",
+    "featured": true,
+    "title": "RANGO NOVA [PERMA]",
+    "oldPrice": 8.00,
+    "price": 4.00,
+    "discount": "50% OFF",
+    "accent": "#38bdf8",
+    "badge": "☄️",
+    "perks": [
+      "Prefijo [Nova] permanente en toda la Network",
+      "Acceso a /fly en el Lobby y /hat en Survival",
+      "2 llaves Astrales mensuales incluidas"
+    ]
+  },
+  {
+    "id": "eclipse-perma",
+    "category": "rangos",
+    "featured": true,
+    "title": "RANGO ECLIPSE [PERMA]",
+    "oldPrice": 24.00,
+    "price": 12.00,
+    "discount": "50% OFF",
+    "accent": "#a855f7",
+    "badge": "🌑",
+    "perks": [
+      "Prefijo [Eclipse] animado en tabulador y chat",
+      "5 parcelas / hogares extra en Survival y Skyblock",
+      "Kit Eclipse cada 24 horas + partículas exclusivas"
+    ]
+  },
+  {
+    "id": "astral-plus-perma",
+    "category": "rangos",
+    "featured": true,
+    "title": "RANGO ASTRAL+ [PERMA]",
+    "oldPrice": 60.00,
+    "price": 30.00,
+    "discount": "50% OFF",
+    "accent": "#f59e0b",
+    "badge": "✦",
+    "perks": [
+      "Máximo rango de AstralCraft de por vida",
+      "Prioridad absoluta al entrar en modalidades llenas",
+      "Acceso anticipado a temporadas y mascotas cósmicas"
+    ]
+  },
+  {
+    "id": "pack-llaves-cosmicas",
+    "category": "llaves",
+    "featured": false,
+    "title": "X5 LLAVES CÓSMICAS",
+    "oldPrice": 15.00,
+    "price": 9.50,
+    "discount": "35% OFF",
+    "accent": "#06b6d4",
+    "badge": "🗝️",
+    "perks": [
+      "5 llaves para abrir en /warp crates",
+      "Probabilidad de armaduras encantadas nivel máximo",
+      "Entrega instantánea al estar conectado"
+    ]
+  },
+  {
+    "id": "astral-coins-1000",
+    "category": "coins",
+    "featured": false,
+    "title": "1,000 ASTRAL COINS",
+    "oldPrice": 12.00,
+    "price": 8.00,
+    "discount": "OFERTA",
+    "accent": "#10b981",
+    "badge": "💎",
+    "perks": [
+      "Moneda oficial utilizable en /tienda dentro del juego",
+      "Válido para cosméticos, pases de batalla y boosters",
+      "No caducan entre temporadas"
+    ]
+  },
+  {
+    "id": "unban-global",
+    "category": "unbans",
+    "featured": false,
+    "title": "DESBANEO GLOBAL",
+    "oldPrice": 20.00,
+    "price": 15.00,
+    "discount": "25% OFF",
+    "accent": "#ef4444",
+    "badge": "🛡️",
+    "perks": [
+      "Revoca una sanción activa en la Network",
+      "No aplica para sanciones por contracargos",
+      "Procesado automáticamente en menos de 10 minutos"
+    ]
+  }
+]

@@ -1,0 +1,20 @@
+:root {
+    --bg-page: #090a11;
+    --bg-panel: #121422;
+    --bg-card: #191c30;
+    --bg-hover: #222640;
+    --text-main: #f8fafc;
+    --text-muted: #94a3b8;
+    --border-subtle: rgba(148, 163, 184, 0.12);
+
+    --astral-purple: #8b5cf6;
+    --astral-cyan: #06b6d4;
+    --astral-gold: #f59e0b;
+    --astral-pink: #ec4899;
+    --astral-green: #10b981;
+    --astral-red: #ef4444;
+
+    --radius-lg: 14px;
+    --radius-md: 10px;
+    --radius-sm: 6px;
+}
